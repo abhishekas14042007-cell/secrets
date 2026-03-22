@@ -1,0 +1,11 @@
+name: Secret Demo
+
+on: [push]
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Use Secret
+      run: echo "Secret is ${{ secrets.MY_SECRET_KEY }}"
